@@ -42,9 +42,9 @@ jobs:
       fail-fast: false
       matrix:
         distro:
+          - debian13
           - debian12
-          - debian11
-          - rockylinux9
+          - rockylinux10
 
     steps:
       - name: Check out the codebase.

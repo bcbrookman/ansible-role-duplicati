@@ -1,5 +1,5 @@
 ---
-duplicati_package_release: v2.4.1.0_stable_2026-10-29
+duplicati_package_release: v2.4.1.2_stable_2026-11-30
 duplicati_package_os: >-
     {{
       {
