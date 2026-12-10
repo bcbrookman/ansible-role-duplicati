@@ -10,11 +10,11 @@ galaxy_info:
   platforms:  # https://galaxy.ansible.com/api/v1/platforms/
     - name: Debian
       versions:
+        - trixie
         - bookworm
-        - bullseye
     - name: EL
       versions:
-        - "9"
+        - "10"
 
   galaxy_tags:
     - backup
