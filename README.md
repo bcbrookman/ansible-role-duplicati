@@ -6,9 +6,9 @@ An Ansible role to install the Duplicati backup client on Linux. It downloads an
 
 This role is currently tested on the following platforms, but should also work on other modern Debian and RHEL based distros.
 
+- Debian 13
 - Debian 12
-- Debian 11
-- Rocky Linux 9
+- Rocky Linux 10
 
 > [!NOTE]
 > You may have to override the `duplicati_dependencies` variable in your inventory when using other distros as package names may differ from distro to distro. See [Role Variables](#role-variables) below.
